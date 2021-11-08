@@ -1,0 +1,9 @@
+## Stuff I have googled (or will google) many times
+
+### Bash
+* Is a variable defined?
+  * `if [ -z "$1" ]; then echo "Is empty"; else echo "not empty"; fi`
+  * https://stackoverflow.com/questions/228544/how-to-tell-if-a-string-is-not-defined-in-a-bash-shell-script
+* Loop over a range
+  * `for x in $(seq 1 24); do echo $x; done`
+  * https://stackoverflow.com/questions/169511/how-do-i-iterate-over-a-range-of-numbers-defined-by-variables-in-bash
