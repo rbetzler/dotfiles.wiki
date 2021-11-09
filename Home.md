@@ -15,3 +15,14 @@
   foo = $(call reverse,a,b)
   ```
   * https://www.gnu.org/software/make/manual/html_node/Call-Function.html#Call-Function
+
+### Vim
+* Macros
+  ```
+  # Record
+  q[key_to_map][commands]q
+  q w yiw q
+  # Use
+  @w
+  ```
+  * https://www.redhat.com/sysadmin/use-vim-macros
