@@ -26,3 +26,7 @@
   @w
   ```
   * https://www.redhat.com/sysadmin/use-vim-macros
+
+### Yamllint
+* Disable long lines `# yamllint disable-line rule:line-length`
+  * https://yamllint.readthedocs.io/en/stable/disable_with_comments.html#disabling-checks-for-a-specific-line
