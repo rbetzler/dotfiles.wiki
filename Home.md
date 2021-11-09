@@ -7,3 +7,11 @@
 * Loop over a range
   * `for x in $(seq 1 24); do echo $x; done`
   * https://stackoverflow.com/questions/169511/how-do-i-iterate-over-a-range-of-numbers-defined-by-variables-in-bash
+
+### Makefile
+* Functions
+  ```
+  reverse = $(2) $(1)
+  foo = $(call reverse,a,b)
+  ```
+  * https://www.gnu.org/software/make/manual/html_node/Call-Function.html#Call-Function
