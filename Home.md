@@ -1,9 +1,14 @@
 ## Stuff I have googled (or will google) many times
 
 ### Bash
-* Is a variable defined?
+* Is a variable defined or empty `""`?
   * `if [ -z "$1" ]; then echo "Is empty"; else echo "not empty"; fi`
   * https://stackoverflow.com/questions/228544/how-to-tell-if-a-string-is-not-defined-in-a-bash-shell-script
+* Is a variable defined and not empty?
+  * ```
+    if [ -z ${var+x} ]; then echo "var is unset"; else echo "var is set to '$var'"; fi
+    ```
+  * https://stackoverflow.com/questions/3601515/how-to-check-if-a-variable-is-set-in-bash
 * Loop over a range
   * `for x in $(seq 1 24); do echo $x; done`
   * https://stackoverflow.com/questions/169511/how-do-i-iterate-over-a-range-of-numbers-defined-by-variables-in-bash
