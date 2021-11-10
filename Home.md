@@ -7,6 +7,15 @@
 * Loop over a range
   * `for x in $(seq 1 24); do echo $x; done`
   * https://stackoverflow.com/questions/169511/how-do-i-iterate-over-a-range-of-numbers-defined-by-variables-in-bash
+* Or conditions
+  * ```
+    x="123"
+    if [ "$x" = "456" ] || [ "$x" = "789" ]; then
+      echo "Found a match"
+    else
+      echo "No match"
+    fi
+    ```
 
 ### Makefile
 * Functions
