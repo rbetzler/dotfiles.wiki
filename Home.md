@@ -40,7 +40,16 @@
   @w
   ```
   * https://www.redhat.com/sysadmin/use-vim-macros
-
+* Find next, or prior, occurence of a char
+  ```
+  # For next
+  f[char]
+  # For prior
+  F[char]
+  # For the next 'a'
+  fa
+  ```
+  * https://unix.stackexchange.com/questions/21185/jump-to-specific-character-in-a-line-in-vi/21186
 ### Yamllint
 * Disable long lines `# yamllint disable-line rule:line-length`
   * https://yamllint.readthedocs.io/en/stable/disable_with_comments.html#disabling-checks-for-a-specific-line
