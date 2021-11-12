@@ -22,6 +22,21 @@
     fi
     ```
 
+### DOT Diagrams
+* ```
+  import graphviz
+  dot = graphviz.Digraph(comment='An example')
+  dot.node('A', 'Start')
+  dot.node('B', 'Middle')
+  dot.node('C', 'End')
+  dot.edges(['AB', 'AC'])
+  dot.edge('B', 'C', constraint='false')
+  # Print config
+  print(dot.source)
+  # Write and open file
+  dot.render('/tmp/ex_dot.gv', view=True)
+  ```
+
 ### Makefile
 * Functions
   ```
@@ -50,6 +65,7 @@
   fa
   ```
   * https://unix.stackexchange.com/questions/21185/jump-to-specific-character-in-a-line-in-vi/21186
+
 ### Yamllint
 * Disable long lines `# yamllint disable-line rule:line-length`
   * https://yamllint.readthedocs.io/en/stable/disable_with_comments.html#disabling-checks-for-a-specific-line
