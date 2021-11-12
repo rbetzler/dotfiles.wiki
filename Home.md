@@ -47,6 +47,7 @@
 
 ### Other
 * Convert PDF to PNG `pdftoppm ./my_pdf.pdf ./my_image -png`
+  * https://askubuntu.com/questions/50170/how-to-convert-pdf-to-image
 
 ### Vim
 * Macros
