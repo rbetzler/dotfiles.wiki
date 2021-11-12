@@ -45,6 +45,9 @@
   ```
   * https://www.gnu.org/software/make/manual/html_node/Call-Function.html#Call-Function
 
+### Other
+* Convert PDF to PNG `pdftoppm ./my_pdf.pdf ./my_image -png`
+
 ### Vim
 * Macros
   ```
