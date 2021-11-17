@@ -1,5 +1,8 @@
 ## Stuff I have googled (or will google) many times
 
+### Awk
+* Deduplicate lines a file `awk '!seen[$0]++' my_file`
+
 ### Bash
 * Is a variable defined or empty `""`?
   * `if [ -z "$1" ]; then echo "Is empty"; else echo "not empty"; fi`
