@@ -72,6 +72,8 @@
   fa
   ```
   * https://unix.stackexchange.com/questions/21185/jump-to-specific-character-in-a-line-in-vi/21186
+* Swap single for double quotes: `cs'"`
+  * https://github.com/tpope/vim-surround
 
 ### Yamllint
 * Disable long lines `# yamllint disable-line rule:line-length`
