@@ -26,6 +26,7 @@
     ```
 
 ### DOT Diagrams
+* Via the cli `dot -Tpng /tmp/plot.dot > /tmp/plot.png`
 * ```
   import graphviz
   dot = graphviz.Digraph(comment='An example')
@@ -39,6 +40,17 @@
   # Write and open file
   dot.render('/tmp/ex_dot.gv', view=True)
   ```
+*  ```
+  digraph D {
+    A [shape=diamond]
+    B [shape=box]
+    C [shape=circle]
+    A -> B [style=dashed, color=grey]
+    A -> C [color="black:invis:black"]
+    A -> D [penwidth=5, arrowhead=none]
+  }
+  ```
+  * https://renenyffenegger.ch/notes/tools/Graphviz/examples/index 
 
 ### Makefile
 * Functions
