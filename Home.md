@@ -48,6 +48,15 @@
   ```
   * https://www.gnu.org/software/make/manual/html_node/Call-Function.html#Call-Function
 
+### Python
+* Every nth item in a loop
+  ```
+  for n in range(0, 100):
+      if n % 10 == 0:
+          print(n)
+  ```
+  * https://stackoverflow.com/questions/21879424/do-something-every-n-iterations-without-using-counter-variable
+
 ### Other
 * Convert PDF to PNG `pdftoppm ./my_pdf.pdf ./my_image -png`
   * https://askubuntu.com/questions/50170/how-to-convert-pdf-to-image
