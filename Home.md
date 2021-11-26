@@ -50,7 +50,7 @@
     A -> D [penwidth=5, arrowhead=none]
   }
   ```
-  * https://renenyffenegger.ch/notes/tools/Graphviz/examples/index 
+  * https://renenyffenegger.ch/notes/tools/Graphviz/examples/index
 
 ### Makefile
 * Functions
