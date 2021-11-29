@@ -24,6 +24,12 @@
       echo "No match"
     fi
     ```
+* `set -euxo pipefail`
+  * `e` exit immediately
+  * `u` unbound variable
+  * `x` print all commands to terminal
+  * `o pipefail` if one command errors, return that error code no matter what
+  * https://gist.github.com/mohanpedala/1e2ff5661761d3abd0385e8223e16425
 
 ### DOT Diagrams
 * Via the cli `dot -Tpng /tmp/plot.dot > /tmp/plot.png`
