@@ -79,6 +79,48 @@
 * Convert PDF to PNG `pdftoppm ./my_pdf.pdf ./my_image -png`
   * https://askubuntu.com/questions/50170/how-to-convert-pdf-to-image
 
+### SQL
+* Compare two tables
+  ```sql
+  (
+    select * from `staging`.rlb.123
+    except distinct
+    select * from `staging`.rlb.456
+  )
+  union all
+  (
+    select * from `staging`.rlb.456
+    except distinct
+    select * from `staging`.rlb.123
+  )
+  limit 10
+  ```
+* BQ specific
+  ```sql
+  with
+  l as (
+    select
+      x as data
+    , farm_fingerprint(format("%t", x)) as h
+    from `staging`.stg.123 as x
+  )
+  , r as (
+    select
+        x as data
+      , farm_fingerprint(format("%t", x)) as h
+    from `staging`.rlb.123 as x
+  )
+  select case when l.h is null then "new on right" else "new on left" end as rec_diff
+  from l
+  full join r
+    on l.h = r.h
+  where
+    l.h is null
+    or
+    r.h is null
+  limit 10
+  ```
+
 ### Vim
 * Macros
   ```
