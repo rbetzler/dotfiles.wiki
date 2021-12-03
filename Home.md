@@ -1,5 +1,7 @@
 ## Stuff I have googled (or will google) many times
 
+General: https://devhints.io/
+
 ### Awk
 * Change separator `echo '123;456' | awk -F';' '{print $2}'`
 * Specify row `echo '123\n456' | awk 'NR==1 {print}'`
