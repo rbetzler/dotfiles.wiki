@@ -6,6 +6,7 @@
 * Deduplicate lines a file `awk '!seen[$0]++' my_file`
 
 ### Bash
+* https://devhints.io/bash
 * Is a variable defined or empty `""`?
   * `if [ -z "$1" ]; then echo "Is empty"; else echo "not empty"; fi`
   * https://stackoverflow.com/questions/228544/how-to-tell-if-a-string-is-not-defined-in-a-bash-shell-script
@@ -32,6 +33,8 @@
   * `x` print all commands to terminal
   * `o pipefail` if one command errors, return that error code no matter what
   * https://gist.github.com/mohanpedala/1e2ff5661761d3abd0385e8223e16425
+* On failure, run a command `echo $qwe || echo 'that failed'`
+* On success, run a command `echo 123 && echo 'that worked'`
 
 ### DOT Diagrams
 * Via the cli `dot -Tpng /tmp/plot.dot > /tmp/plot.png`
@@ -60,6 +63,12 @@
   ```
   * https://renenyffenegger.ch/notes/tools/Graphviz/examples/index
 
+### Find
+* https://devhints.io/find
+
+### Grep
+* https://devhints.io/grep
+
 ### Makefile
 * Functions
   ```
@@ -80,6 +89,9 @@
 ### Other
 * Convert PDF to PNG `pdftoppm ./my_pdf.pdf ./my_image -png`
   * https://askubuntu.com/questions/50170/how-to-convert-pdf-to-image
+
+### Sed
+* https://devhints.io/sed
 
 ### SQL
 * Compare two tables
@@ -124,6 +136,7 @@
   ```
 
 ### Vim
+* https://devhints.io/vim
 * Macros
   ```
   # Record
