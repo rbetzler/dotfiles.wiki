@@ -1,6 +1,8 @@
 ## Stuff I have googled (or will google) many times
 
 ### Awk
+* Change separator `echo '123;456' | awk -F';' '{print $2}'`
+* Specify row `echo '123\n456' | awk 'NR==1 {print}'`
 * Deduplicate lines a file `awk '!seen[$0]++' my_file`
 
 ### Bash
