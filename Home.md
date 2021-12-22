@@ -111,8 +111,8 @@ General: https://devhints.io/
   )
   limit 10
   ```
-* BQ specific
-  ```sql
+### SQL BQ
+* ```sql
   with
   l as (
     select
@@ -136,6 +136,11 @@ General: https://devhints.io/
     r.h is null
   limit 10
   ```
+* List tables in schema
+  ```sql
+  select * from `project`.schema_not_dataset.__TABLES__ ;
+  ```
+
 
 ### Vim
 * https://devhints.io/vim
