@@ -37,6 +37,9 @@ General: https://devhints.io/
   * https://gist.github.com/mohanpedala/1e2ff5661761d3abd0385e8223e16425
 * On failure, run a command `echo $qwe || echo 'that failed'`
 * On success, run a command `echo 123 && echo 'that worked'`
+* First x rows `head -n 3`
+  * On error when piping, `echo 123 |& head -n 1`
+  * https://stackoverflow.com/questions/29693193/pipe-compiler-output-into-head
 
 ### DOT Diagrams
 * Via the cli `dot -Tpng /tmp/plot.dot > /tmp/plot.png`
