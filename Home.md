@@ -56,7 +56,7 @@ General: https://devhints.io/
   # Write and open file
   dot.render('/tmp/ex_dot.gv', view=True)
   ```
-*  ```
+* ```
   digraph D {
     A [shape=diamond]
     B [shape=box]
