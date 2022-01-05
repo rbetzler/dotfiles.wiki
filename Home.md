@@ -6,6 +6,8 @@ General: https://devhints.io/
 * Change separator `echo '123;456' | awk -F';' '{print $2}'`
 * Specify row `echo '123\n456' | awk 'NR==1 {print}'`
 * Deduplicate lines a file `awk '!seen[$0]++' my_file`
+* Open zipped file `awk 'NR==1' <(gzip -dc some_file.csv.gz)`
+  * https://stackoverflow.com/questions/13137501/how-to-use-awk-for-a-compressed-file
 
 ### Bash
 * https://devhints.io/bash
