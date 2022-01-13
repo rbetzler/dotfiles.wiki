@@ -42,6 +42,7 @@ General: https://devhints.io/
 * First x rows `head -n 3`
   * On error when piping, `echo 123 |& head -n 1`
   * https://stackoverflow.com/questions/29693193/pipe-compiler-output-into-head
+* `unzip` to unzip files
 * Move every file up one dir `mv some-dir/* .`
   * https://unix.stackexchange.com/questions/19344/move-folder-content-up-one-level
 
