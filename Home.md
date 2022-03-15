@@ -45,6 +45,9 @@ General: https://devhints.io/
 * `unzip` to unzip files
 * Move every file up one dir `mv some-dir/* .`
   * https://unix.stackexchange.com/questions/19344/move-folder-content-up-one-level
+* Redirect stdout `[cmd] 1> [file]` where file might be `/dev/null`
+* '' stderr `[cmd] 2> [file]`
+* '' everything `[cmd] &> [file]`
 
 ### DOT Diagrams
 * Via the cli `dot -Tpng /tmp/plot.dot > /tmp/plot.png`
