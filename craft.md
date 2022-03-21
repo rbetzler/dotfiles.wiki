@@ -1,1 +1,0 @@
-## Software engineering as craft
